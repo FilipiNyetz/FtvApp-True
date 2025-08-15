@@ -8,7 +8,6 @@
 
 /* Begin PBXBuildFile section */
 		BB2FFBC82E4E4FD200F15AF8 /* FtvApp Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = BB2FFBC72E4E4FD200F15AF8 /* FtvApp Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
-		CCAE62EE2E4FC917006EB81F /* .gitignore in Resources */ = {isa = PBXBuildFile; fileRef = CCAE62ED2E4FC910006EB81F /* .gitignore */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -38,7 +37,6 @@
 /* Begin PBXFileReference section */
 		BB2FFBBA2E4E4FD100F15AF8 /* FtvApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FtvApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		BB2FFBC72E4E4FD200F15AF8 /* FtvApp Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "FtvApp Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		CCAE62ED2E4FC910006EB81F /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -75,7 +73,6 @@
 		BB2FFBB12E4E4FD100F15AF8 = {
 			isa = PBXGroup;
 			children = (
-				CCAE62ED2E4FC910006EB81F /* .gitignore */,
 				BB2FFBBC2E4E4FD100F15AF8 /* FtvApp */,
 				BB2FFBCB2E4E4FD200F15AF8 /* FtvApp Watch App */,
 				BB2FFBBB2E4E4FD100F15AF8 /* Products */,
@@ -183,7 +180,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				CCAE62EE2E4FC917006EB81F /* .gitignore in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
